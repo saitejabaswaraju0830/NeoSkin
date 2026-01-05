@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeoSkin - Premier Skin & Hair Clinic | Hyderabad</title>
+  <meta name="description" content="Advanced dermatology and cosmetology center in Hyderabad. Expert laser treatments, anti-aging solutions, hair restoration, and premium skin care services."/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #1e40af;
+      --secondary: #0f172a;
+      --accent: #3b82f6;
+      --light: #f8fafc;
+      --lighter: #f1f5f9;
+      --dark: #0f0f23;
+      --success: #10b981;
+      --warning: #f59e0b;
+      
+      /* Dark gradient for hero text */
+      --dark-gradient: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+      
+      /* Light gradient for franchise text */
+      --light-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+      
+      /* Original gradient */
+      --gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    }
+
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      color: #334155;
+      background: #ffffff;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container { 
+      max-width: 1400px; 
+      margin: 0 auto; 
+      padding: 0 24px; 
+    }
+
+    /* Enhanced Header */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.98);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0;
+    }
+
+    .logo {
+      font-size: 2.25rem;
+      font-weight: 800;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo i { font-size: 2.5rem; }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--secondary);
+      font-weight: 500;
+      font-size: 1rem;
+      padding: 8px 16px;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--primary);
+      background: rgba(30,58,138,0.1);
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .hamburger {
+      display: none;
+      font-size: 2rem;
+      color: var(--secondary);
+      cursor: pointer;
+    }
+
+    .mobile-only {
+      display: none;
+    }
+
+    .btn {
+      padding: 14px 32px;
+      border: none;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: white;
+      box-shadow: 0 4px 20px rgba(30,58,138,0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(30,58,138,0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    #hero {
+      min-height: 100vh;
+      background: var(--gradient), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f8fafc" width="1200" height="600"/><circle fill="%23e2e8f0" opacity="0.3" cx="200" cy="150" r="80"/><circle fill="%23cbd5e1" opacity="0.4" cx="900" cy="300" r="120"/><circle fill="%2394a3b8" opacity="0.2" cx="400" cy="450" r="60"/></svg>');
+      background-blend-mode: overlay;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-content {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 800;
+      margin-bottom: 2rem;
+      line-height: 1.1;
+      text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      background: var(--dark-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-content p {
+      font-size: 1.5rem;
+      margin-bottom: 3rem;
+      opacity: 0.95;
+      font-weight: 300;
+      background: var(--dark-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Section Styling */
+    section { 
+      padding: 120px 0; 
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 5rem;
+    }
+
+    h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: var(--gradient);
+      border-radius: 2px;
+    }
+
+    h2 span { 
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* About Section */
+    #about {
+      background: var(--lighter);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-text h3 {
+      color: var(--primary);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+
+    .doctors-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .doctor {
+      padding: 1.5rem;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+      border-left: 4px solid var(--primary);
+    }
+
+    .doctor-name {
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    /* Services */
+    #services .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .service-card {
+      background: white;
+      padding: 3rem 2.5rem;
+      border-radius: 24px;
+      text-align: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+      border: 1px solid rgba(30,58,138,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--gradient);
+    }
+
+    .service-card:hover {
+      transform: translateY(-20px) scale(1.02);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+    }
+
+    .service-card i {
+      font-size: 4rem;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 1rem;
+    }
+
+    /* Gallery */
+    #gallery {
+      background: var(--light);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+      transition: all 0.5s ease;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    /* Stats Section */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 3rem;
+      margin: 5rem 0;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 4rem;
+      font-weight: 800;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      line-height: 1;
+    }
+
+    /* Franchise */
+    #franchise {
+      background: var(--gradient);
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #franchise::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1.5" fill="white" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+      animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    #franchise h2 span,
+    #franchise p,
+    #franchise .section-header p {
+      background: var(--light-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Testimonials */
+    #testimonials .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      text-align: center;
+      position: relative;
+    }
+
+    .stars {
+      color: #fbbf24;
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+      color: #475569;
+    }
+
+    .client-name {
+      font-weight: 700;
+      color: var(--secondary);
+      font-size: 1.1rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.5rem;
+      background: var(--lighter);
+      border-radius: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .contact-item:hover {
+      background: var(--light);
+      transform: translateX(10px);
+    }
+
+    .contact-item i {
+      font-size: 1.5rem;
+      color: var(--primary);
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(30,58,138,0.1);
+      border-radius: 12px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .booking-form {
+      background: white;
+      padding: 3rem;
+      border-radius: 24px;
+      box-shadow: 0 25px 80px rgba(0,0,0,0.1);
+      border: 1px solid rgba(30,58,138,0.1);
+    }
+
+    .booking-form h3 {
+      color: var(--primary);
+      font-size: 1.75rem;
+      margin-bottom: 2rem;
+      font-weight: 700;
+    }
+
+    .booking-form input,
+    .booking-form select,
+    .booking-form textarea {
+      width: 100%;
+      padding: 18px 20px;
+      margin-bottom: 1.5rem;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: all 0.3s ease;
+    }
+
+    .booking-form input:focus,
+    .booking-form select:focus,
+    .booking-form textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(30,58,138,0.1);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: white;
+      padding: 5rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-section h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: white;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      transition: color 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-icons a {
+      width: 48px;
+      height: 48px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.25rem;
+      transition: all 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      background: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 2.5rem;
+      border-top: 1px solid #334155;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      .about-grid, .contact-grid { 
+        grid-template-columns: 1fr; 
+        gap: 3rem;
+      }
+      
+      .nav-links {
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(255,255,255,0.98);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li {
+        width: 100%;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 1.5rem;
+        text-align: center;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+      }
+
+      .mobile-only {
+        display: block;
+        padding: 1.5rem;
+      }
+
+      .header-actions {
+        display: none;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+      }
+
+      section { 
+        padding: 80px 0; 
+      }
+
+      .gallery-item img {
+        height: 250px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-content p {
+        font-size: 1.25rem;
+      }
+
+      .logo {
+        font-size: 1.75rem;
+      }
+
+      .logo i {
+        font-size: 2rem;
+      }
+
+      .hamburger {
+        font-size: 1.75rem;
+      }
+
+      .service-card {
+        padding: 2rem 1.5rem;
+      }
+
+      .testimonial-card {
+        padding: 2rem 1.5rem;
+      }
+
+      .booking-form {
+        padding: 2rem 1.5rem;
+      }
+
+      .gallery-item img {
+        height: 200px;
+      }
+
+      .stat-number {
+        font-size: 3rem;
+      }
+    }
+
+    /* Smooth Scrolling & Animations */
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in-up {
+      animation: fadeInUp 0.8s ease forwards;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="container">
+      <div class="logo">
+        <i class="fas fa-spa"></i>
+        NeoSkin
+      </div>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#franchise">Franchise</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="mobile-only">
+          <a href="tel:+918008439226" class="btn btn-outline">
+            <i class="fas fa-phone"></i> 
+          </a>
+        </li>
+        <li class="mobile-only">
+          <a href="#booking" class="btn btn-primary">
+            <i class="fas fa-calendar-check"></i>
+          </a>
+        </li>
+      </ul>
+      <div class="header-actions">
+        <a href="tel:+918008439226" class="btn btn-outline">
+          <i class="fas fa-phone"></i> 
+        </a>
+        <a href="#booking" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1 class="fade-in-up">Advanced Dermatology &<br>Premium Aesthetics</h1>
+      <p class="fade-in-up">World-class skin and hair treatments by expert dermatologists. Personalized care for radiant, youthful results.</p>
+      <div class="hero-buttons fade-in-up">
+        <a href="#booking" class="btn btn-primary">Book Consultation</a>
+        <a href="#services" class="btn btn-outline">View Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="fade-in-up">
+    <div class="container">
+      <div class="section-header">
+        <h2>Premier <span>Skin & Hair Clinic</span> in Hyderabad</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Excellence in Medical Cosmetology</h3>
+          <p>NeoSkin represents the pinnacle of advanced dermatological care in Hyderabad. Our state-of-the-art facility combines cutting-edge technology with personalized treatment plans to deliver exceptional results.</p>
+          <p>Led by internationally trained dermatologists, we specialize in safe, effective solutions for all skin and hair concerns with a focus on natural enhancement and long-term wellness.</p>
+          <p><strong>Complimentary Expert Consultation</strong> | Advanced Technology | Proven Results</p>
+          <a href="#booking" class="btn btn-primary" style="margin-top: 1.5rem;">Schedule Consultation</a>
+        </div>
+        <div>
+          <h3 style="color: var(--primary); margin-bottom: 2rem;">Our Expert Dermatologists</h3>
+          <div class="doctors-grid">
+            <div class="doctor">
+              <div class="doctor-name">Dr. Padmavathi</div>
+              <div>MBBS, PG Cosmetology – Indian Institute of Cosmetology, Mumbai</div>
+              <div>Advanced Certification – International School of Cosmetology</div>
+            </div>
+            <div class="doctor">
+              <div class="doctor-name">Dr. Sneha</div>
+              <div>MBBS, DDVL, FAM (Germany)</div>
+            </div>
+            <div class="doctor">
+              <div class="doctor-name">Dr. Jitesh Shetty</div>
+              <div>MBBS, DVD, MD(AM), FAGE(MAN), MRSH(London), FWSIM(USA)</div>
+              <div><em>Pioneer in Advanced Face Contouring Techniques</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Advanced <span>Treatment Solutions</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in-up">
+          <i class="fas fa-sun"></i>
+          <h3>Skin Brightening</h3>
+          <p>Advanced therapies including HydraFacial, IV Glutathione, and medical-grade peels for luminous, even-toned complexion.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-clock"></i>
+          <h3>Anti-Aging Solutions</h3>
+          <p>Comprehensive age management with botox, dermal fillers, thread lifts, and laser skin tightening for youthful vitality.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-bolt-lightning"></i>
+          <h3>Laser Hair Reduction</h3>
+          <p>Painless diode laser technology for permanent hair reduction. Safe for all skin types with guaranteed results.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-magic"></i>
+          <h3>Acne Scar Revision</h3>
+          <p>CO2 fractional laser, subcision, and PRP therapy to dramatically improve acne scars and skin texture.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-palette"></i>
+          <h3>Pigmentation Control</h3>
+          <p>Targeted treatments for melasma, sunspots, and hyperpigmentation using Q-Switch Nd:YAG and chemical reconstruction.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-leaf"></i>
+          <h3>Hair Restoration</h3>
+          <p>PRP therapy, mesotherapy, and advanced regrowth formulas to combat hair loss and stimulate follicle regeneration.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-vial"></i>
+          <h3>Chemical Peels</h3>
+          <p>Medical-grade peels customized for acne, pigmentation, and anti-aging with zero downtime options available.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <i class="fas fa-pen-ruler"></i>
+          <h3>Aesthetic Enhancements</h3>
+          <p>Precision microblading, lip blushing, and advanced tattoo removal with state-of-the-art Pico laser technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Transformation <span>Gallery</span></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">5000+</span>
+          <div>Happy Patients</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">98%</span>
+          <div>Success Rate</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <div>Branches</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <div>Years Experience</div>
+        </div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1621368226830-10c7a75f2803?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="HydraFacial Skin Brightening Results" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Professional Skin Treatment" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1598343753447-88f739ab20aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Laser Hair Removal Session" loading="lazy">
+        </div>
+        <div class="gallery-item">
+         
+
+         <img src="https://images.unsplash.com/photo-1552311544-e1ac7ec3ce9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Radiant Skin Transformation" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1574169208507-84376144848b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Modern Dermatology Clinic" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1556228574-b5ca99d5125c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Before After Skin Results" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Franchise Section -->
+  <section id="franchise">
+    <div class="container">
+      <div class="section-header">
+        <h2>Franchise <span>Opportunity</span></h2>
+      </div>
+      <p style="font-size: 1.4rem; max-width: 800px; margin: 0 auto 2rem;">
+        Partner with India's fastest-growing premium dermatology chain. Proven business model with comprehensive training and marketing support.
+      </p>
+      <p style="font-size: 1.25rem; font-weight: 500; margin-bottom: 3rem;">
+        <strong>Established Branches:</strong> Kukatpally • Secunderabad • Dilsukhnagar • Gachibowli • Tarnaka • Madinaguda • Nallagandla • Manchirevula
+      </p>
+      <a href="#contact" class="btn btn-primary" style="background: white; color: var(--primary); font-size: 1.1rem; padding: 18px 40px;">
+        Explore Franchise <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>Client <span>Testimonials</span></h2>
+        <p style="font-size: 1.25rem; color: #64748b; max-width: 600px; margin: 0 auto;">4.8⭐ – Based on 231+ Verified Reviews</p>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-text">"Outstanding HydraFacial treatment! My skin has never looked healthier. The entire team at NeoSkin provided exceptional care."</div>
+          <div class="client-name">— 3veni Suresh</div>
+        </div>
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-text">"Likhitha delivered exceptional service. The HydraFacial results exceeded my expectations. Highly recommend NeoSkin!"</div>
+          <div class="client-name">— Sakhare Vijaylaxmi</div>
+        </div>
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-text">"Professional clinic with excellent results. My skin concerns were addressed effectively. Great experience overall."</div>
+          <div class="client-name">— Mujtaba Affan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2><span>Contact & Book</span> Appointment</h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <div style="font-weight: 700; font-size: 1.1rem;">Primary Line</div>
+                <a href="tel:+918008439226" style="color: inherit; font-size: 1.25rem;">+91 80084 39226</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <div style="font-weight: 700; font-size: 1.1rem;">Alternate Line</div>
+                <a href="tel:+918008439106" style="color: inherit; font-size: 1.25rem;">+91 80084 39106</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <div style="font-weight: 700; font-size: 1.1rem;">Email</div>
+                <a href="mailto:info@neoskin.in" style="color: inherit; font-size: 1.1rem;">info@neoskin.in</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <div style="font-weight: 700; font-size: 1.1rem;">Multiple Locations</div>
+                <div>Kukatpally • Secunderabad • Dilsukhnagar • Gachibowli & 7+ more</div>
+              </div>
+            </div>
+          </div>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://whatsapp.com" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div id="booking" class="booking-form">
+          <h3>Book Your Consultation</h3>
+          <form id="bookingForm">
+            <input type="text" placeholder="Full Name *" required>
+            <input type="tel" placeholder="Phone Number *" required>
+            <input type="text" placeholder="Preferred Location">
+            <select required>
+              <option value="">Select Treatment</option>
+              <option>Laser Hair Reduction</option>
+              <option>HydraFacial / Skin Brightening</option>
+              <option>Anti-Aging Treatments</option>
+              <option>Acne Scar Treatment</option>
+              <option>Pigmentation Treatment</option>
+              <option>Hair Regrowth Therapy</option>
+              <option>Chemical Peels</option>
+              <option>Consultation Only</option>
+            </select>
+            <input type="date" required>
+            <textarea rows="3" placeholder="Additional Notes (Optional)"></textarea>
+            <button type="submit" class="btn btn-primary" style="font-size: 1.1rem;">
+              <i class="fas fa-paper-plane"></i>
+              Confirm Booking
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3><i class="fas fa-spa" style="color: var(--accent); margin-right: 10px;"></i>NeoSkin</h3>
+          <p>Premier Dermatology & Medical Aesthetics Center</p>
+          <p><strong>24/7 Support:</strong> +91 80084 39226</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#hero"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Treatments</h3>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Skin Brightening</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Laser Hair Removal</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Hair Restoration</a></li>
+            <li><a href="#franchise"><i class="fas fa-chevron-right"></i> Franchise</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Our Network</h3>
+          <p style="color: #94a3b8; line-height: 1.8;">
+            Kukatpally | Secunderabad | Dilsukhnagar |<br>
+            Gachibowli | Tarnaka | Madinaguda |<br>
+            Nallagandla | Manchirevula
+          </p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 NeoSkin Dermatology. All Rights Reserved | Designed & Developed by DigitalZap
+      </div>
+    </div>
+  </footer>
+
+  <!-- Services, Gallery, Franchise, Testimonials, Contact, Footer sections remain the same as in previous code -->
+  <!-- (Omitted here for brevity — they are identical to the full version above) -->
+
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.querySelector('i').classList.toggle('fa-bars');
+      hamburger.querySelector('i').classList.toggle('fa-times');
+    });
+
+    // Active nav link on scroll
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-links a');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 200;
+        if (scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Form submission
+    document.getElementById('bookingForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+      submitBtn.disabled = true;
+
+      setTimeout(() => {
+        alert('Thank you! Your appointment request has been submitted successfully.\nOur team will contact you soon.');
+        this.reset();
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
